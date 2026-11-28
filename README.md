@@ -30,10 +30,6 @@ An interactive Power BI dashboard that shows how a coffee shop's sales changed f
 4. Built the dashboard with a month slicer that filters every visual.
 5. Added tooltip pages that show sales, orders and quantity when you hover over a day or an hour.
 
-## Key Findings
-- [Add finding 1 with a real number]
-- [Add finding 2 with a real number]
-- [Add finding 3 with a real number]
 
 ## Dashboard Screenshot
 ![Dashboard](Screenshot%202026-11-28%20102458.png)
